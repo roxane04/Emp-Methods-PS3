@@ -433,15 +433,6 @@ ggsave(
   dpi = 300
 )
 9. Figure 4: Robustness checks of RD estimates
-# Prepare data
-d$avgverb[!is.na(d$avgverb) & d$avgverb > 100] <- d$avgverb[!is.na(d$avgverb) & d$avgverb > 100] - 100
-d$avgmath[!is.na(d$avgmath) & d$avgmath > 100] <- d$avgmath[!is.na(d$avgmath) & d$avgmath > 100] - 100
-d$avgverb[!is.na(d$verbsize) & d$verbsize == 0] <- NA
-d$avgmath[!is.na(d$mathsize) & d$mathsize == 0] <- NA
-
-d <- subset(d, classize > 1 & classize < 45 &
-              c_size > 5 & c_leom == 1 & c_pik < 3 &
-              !is.na(avgverb))
 
 # One row of the table
 one_row <- function(label, bw = 5, donut = 0, order = 1,
