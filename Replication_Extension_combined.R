@@ -432,7 +432,7 @@ ggsave(
   height = 5,
   dpi = 300
 )
-9. Figure 4: Robustness checks of RD estimates
+# 9. Figure 4: Robustness checks of RD estimates
 
 # One row of the table
 one_row <- function(label, bw = 5, donut = 0, order = 1,
