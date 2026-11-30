@@ -6,6 +6,11 @@ library(haven)
 library(AER)
 library(sandwich)
 library(lmtest)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(knitr)
+library(kableExtra)
 
 # 1. Load data
 d <- read_dta("C:/Users/roxan/OneDrive/Documents/Master UZH/S1/Empirical Methods/Problem Sets/PS3/Converted do files/final5.dta")
@@ -198,7 +203,7 @@ knitr::kable(
   ))
 
 
-#6. Figure
+#6. Figure 1: Predicted and actual class size
 
 library(ggplot2)
 library(dplyr)
@@ -358,7 +363,7 @@ print(coeftest(
 ))
 
 
-# 8. Figure: class size and achievement around the thresholds
+# 8. Figure 3: class size and achievement around the thresholds
 
 plot_data <- rd_data %>%
   select(distance, classize, avgverb, avgmath) %>%
@@ -427,7 +432,7 @@ ggsave(
   height = 5,
   dpi = 300
 )
-
+9. Figure 4: Robustness checks of RD estimates
 # Prepare data
 d$avgverb[!is.na(d$avgverb) & d$avgverb > 100] <- d$avgverb[!is.na(d$avgverb) & d$avgverb > 100] - 100
 d$avgmath[!is.na(d$avgmath) & d$avgmath > 100] <- d$avgmath[!is.na(d$avgmath) & d$avgmath > 100] - 100
