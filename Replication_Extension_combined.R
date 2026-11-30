@@ -13,7 +13,7 @@ library(knitr)
 library(kableExtra)
 
 # 1. Load data
-d <- read_dta("C:/Users/roxan/OneDrive/Documents/Master UZH/S1/Empirical Methods/Problem Sets/PS3/Converted do files/final5.dta")
+d <- read_dta("data/final5.dta")
 
 
 # 2. Prepare data
